@@ -1,0 +1,44 @@
+2025-08-08 11:25:22,414-INFO-scanning directory sample_data
+2025-08-08 11:25:22,414-INFO-Total files found = 2
+2025-08-08 11:25:22,414-INFO-sample_data/test_log.log
+2025-08-08 11:25:22,414-INFO-File Analyzed : sample_data/test_log.log
+2025-08-08 11:25:22,414-INFO-Total lines : 4
+2025-08-08 11:25:22,414-INFO-Total errors : 1
+2025-08-08 11:25:22,414-INFO-Total warning : 1
+2025-08-08 11:25:22,414-INFO-Total info : 2
+2025-08-08 11:25:22,414-INFO-sample_data/test_data.csv
+2025-08-08 11:25:22,417-INFO-Total rows = 3, columns = 3
+2025-08-08 11:25:22,417-INFO-Column names = ['name', 'age', 'score']
+2025-08-08 11:25:22,418-INFO-Missing values =
+name     0
+age      1
+score    1
+dtype: int64
+2025-08-08 13:12:49,643-INFO-Total rows = 3, columns = 3
+2025-08-08 13:12:49,643-INFO-Column names = ['name', 'age', 'score']
+2025-08-08 13:12:49,645-INFO-Missing values = name     0
+age      1
+score    1
+dtype: int64
+2025-08-08 13:24:24,284-INFO-File Analyzed : test_log.log
+2025-08-08 13:24:24,285-INFO-Total lines : 4
+2025-08-08 13:24:24,285-INFO-Total errors : 1
+2025-08-08 13:24:24,285-INFO-Total warning : 1
+2025-08-08 13:24:24,285-INFO-Total info : 2
+2025-08-08 13:25:07,412-INFO-Total rows = 3, columns = 3
+2025-08-08 13:25:07,413-INFO-Column names = ['name', 'age', 'score']
+2025-08-08 13:25:07,415-INFO-Missing values = name     0
+age      1
+score    1
+dtype: int64
+2025-08-08 13:33:16,860-INFO-Total rows = 3, columns = 3
+2025-08-08 13:33:16,860-INFO-Column names = ['name', 'age', 'score']
+2025-08-08 13:33:16,861-INFO-Missing values = name     0
+age      1
+score    1
+dtype: int64
+2025-08-08 13:33:39,332-INFO-File Analyzed : test_log.log
+2025-08-08 13:33:39,332-INFO-Total lines : 4
+2025-08-08 13:33:39,332-INFO-Total errors : 1
+2025-08-08 13:33:39,332-INFO-Total warning : 1
+2025-08-08 13:33:39,332-INFO-Total info : 2
